@@ -1,0 +1,20 @@
+
+◇ injected env (3) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+deployer: 0x987b188F0f9Ac9D97110D60771daFC0F256cbafd
+
+DataVault  @ 0x37147A64c4289A67D9B9C630A53C29D64211f3dF
+DataLogger @ 0x65Fd3249fB8EaBd98d602bcD6a708B135950A388
+Successfully submitted source code for contract
+contracts/DataVault.sol:DataVault at 0x37147A64c4289A67D9B9C630A53C29D64211f3dF
+for verification on the block explorer. Waiting for verification result...
+
+Successfully verified contract DataVault on the block explorer.
+https://sepolia.etherscan.io/address/0x37147A64c4289A67D9B9C630A53C29D64211f3dF#code
+
+Successfully submitted source code for contract
+contracts/DataLogger.sol:DataLogger at 0x65Fd3249fB8EaBd98d602bcD6a708B135950A388
+for verification on the block explorer. Waiting for verification result...
+
+Successfully verified contract DataLogger on the block explorer.
+https://sepolia.etherscan.io/address/0x65Fd3249fB8EaBd98d602bcD6a708B135950A388#code
